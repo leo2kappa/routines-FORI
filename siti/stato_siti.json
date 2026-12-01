@@ -1,8 +1,8 @@
 {
  "Energia Iscoris": {
   "url": "https://va.mite.gov.it/it-IT/Oggetti/Documentazione/9082/13358",
-  "ultimo_controllo": "2026-10-13",
-  "numero_documenti": 492,
+  "ultimo_controllo": "2026-12-01",
+  "numero_documenti": 493,
   "documenti": [
    {
     "titolo": "Avviso al pubblico del 12/12/2022",
@@ -3939,12 +3939,21 @@
     "codice": "MASE-2026-0085796",
     "data": "12/05/2026",
     "link": "https://va.mite.gov.it/File/Documento/1388765"
+   },
+   {
+    "titolo": "Parere del Ministero della cultura - Soprintendenza Speciale per il PNRR in data 17/11/2026",
+    "file": "MASE-2026-0238633.pdf",
+    "tipologia": "Pareri/Osservazioni Enti (II)",
+    "codice": "MASE-2026-0238633",
+    "data": "18/11/2026",
+    "link": "https://va.mite.gov.it/File/Documento/1448442"
    }
-  ]
+  ],
+  "stato_procedura": "Esame dissenso"
  },
  "Energia Monte Pizzinnu": {
   "url": "https://va.mite.gov.it/it-IT/Oggetti/Documentazione/9084/13361",
-  "ultimo_controllo": "2026-10-13",
+  "ultimo_controllo": "2026-12-01",
   "numero_documenti": 180,
   "documenti": [
    {
@@ -5387,11 +5396,12 @@
     "data": "08/06/2026",
     "link": "https://va.mite.gov.it/File/Documento/1398934"
    }
-  ]
+  ],
+  "stato_procedura": "Istruttoria tecnica CTPNRR-PNIEC"
  },
  "Energia Montetaccu": {
   "url": "https://va.mite.gov.it/it-IT/Oggetti/Documentazione/9722/14307",
-  "ultimo_controllo": "2026-10-13",
+  "ultimo_controllo": "2026-12-01",
   "numero_documenti": 176,
   "documenti": [
    {
@@ -6802,6 +6812,7 @@
     "data": "31/10/2023",
     "link": "https://va.mite.gov.it/File/Documento/926005"
    }
-  ]
+  ],
+  "stato_procedura": "Istruttoria tecnica CTPNRR-PNIEC"
  }
 }
