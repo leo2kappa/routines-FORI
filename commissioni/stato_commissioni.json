@@ -1,5 +1,5 @@
 {
- "ultimo_controllo": "2026-11-06",
+ "ultimo_controllo": "2026-12-01",
  "sedute": [
   {
    "data": "04/11/2026",
@@ -246,6 +246,171 @@
      "titolo": "Convocazione Odg Sc PNIEC n.83",
      "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1428",
      "sha256": "fa3d605de2a63b4b9bb936b1f21d020728aceec4100ef6c01249e862609b5d19"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "30/11/2026",
+   "titolo": "OdG prossima seduta SC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6604",
+   "pdf": [
+    {
+     "titolo": "Convocazione SC PNRR n.82 Prot. 248566 del 3.12.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1466",
+     "sha256": "659adc4c7107854c058c33ff1c57452489d0abe870c747fa960b739b26a6ef81"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "30/11/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6608",
+   "pdf": [
+    {
+     "titolo": "Convoc Ass Plenaria n. 190 del 03.12.2026 Prot. n. 249169 del 30.11.2026",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1467",
+     "sha256": "53c6a1a60ca5a33fbd666c2d2216b9449241fa602370580bab9192b20f1fba27"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "24/11/2026",
+   "titolo": "Revisione OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6579",
+   "pdf": [
+    {
+     "titolo": "Revisione Convocazione Assemblea Plenaria n. 189 del 26.11.2026 Prot. n. 244401 del 24.11.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1465",
+     "sha256": "b29e48d232c3340de2561ea5979377b57c8ab3f96ddcc4bf23705c5272842f4b"
+    }
+   ],
+   "corrispondenze": [
+    {
+     "classificazione": "NEI NOSTRI COMUNI (da confermare)",
+     "progetto_nostro": "Energia Viterbo (comune Viterbo da stato ricerche)",
+     "pdf": "https://va.mite.gov.it/File/DocumentoPortale/1465",
+     "pagina": 2,
+     "nome": "Agrovoltaico Viterbo, ID 11360",
+     "proponente": "Apollo Viterbo S.r.l.",
+     "comune": "Viterbo",
+     "tipo": "agrivoltaico 60 MWp",
+     "fase": "istruttoria VIA"
+    }
+   ]
+  },
+  {
+   "data": "23/11/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6577",
+   "pdf": [
+    {
+     "titolo": "Convocazione Odg Plenaria n.189 Prot. 243684 del 26.11.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1463",
+     "sha256": "667e743db3e690155499a64d47414968529ab8d3e94d3b59d0b8cb13f2a5d085"
+    }
+   ],
+   "corrispondenze": [
+    {
+     "classificazione": "NEI NOSTRI COMUNI (da confermare)",
+     "progetto_nostro": "Energia Viterbo (comune Viterbo da stato ricerche)",
+     "pdf": "https://va.mite.gov.it/File/DocumentoPortale/1463",
+     "pagina": 2,
+     "nome": "Agrovoltaico Viterbo, ID 11360",
+     "proponente": "Apollo Viterbo S.r.l.",
+     "comune": "Viterbo",
+     "tipo": "agrivoltaico 60 MWp",
+     "fase": "istruttoria VIA"
+    }
+   ]
+  },
+  {
+   "data": "19/11/2026",
+   "titolo": "OdG prossima seduta VIA",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6565",
+   "pdf": [
+    {
+     "titolo": "ODG SCVIA n. 74 del 23-11-2026-mod1-prot",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1462",
+     "sha256": "339507749e610452216709d31d6db9fa652d87cf1911974772e2986d4d3c111a"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "17/11/2026",
+   "titolo": "OdG prossima seduta SC PNIEC",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6560",
+   "pdf": [
+    {
+     "titolo": "OdG Convocazione SC PNIEC n. 89 del 19 novembre 2026 prot. 238555 del 17.11.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1459",
+     "sha256": "b1ea5663245ee48bf3c52720ebfb0d776e5b8a47e21d0b7b270b1dd9693049d0"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "16/11/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6557",
+   "pdf": [
+    {
+     "titolo": "Convocazione Odg Plenaria n. 188 Prot. 238081 del 19.11.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1458",
+     "sha256": "d93d94e4d8f268f8c8d4a2a1463cb695125834abddf3e582a41a66d984813f83"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "11/11/2026",
+   "titolo": "OdG prossima seduta VIA, e Plenaria CTVA",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6556",
+   "pdf": [
+    {
+     "titolo": "ODG PLENARIA N.52 DEL 16.11.26-PROT",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1455",
+     "sha256": "79e337a8837142a0622949faaf8a091765ff2d21fb6a4f51a5fa5672a1852e11"
+    },
+    {
+     "titolo": "ODG SCVIA n. 73 del 16-11-2026-mod.-PROT",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1457",
+     "sha256": "ca9edf9a897467f77b993b9031592e2fd69512a483f2ed67abb6420fa4e57e15"
+    }
+   ],
+   "corrispondenze": [],
+   "scartate": [
+    {
+     "pdf": "https://va.mite.gov.it/File/DocumentoPortale/1457",
+     "motivo": "Foligno: solo verifica di ottemperanza di un metanodotto, non impianto FER"
+    }
+   ]
+  },
+  {
+   "data": "10/11/2026",
+   "titolo": "OdG prossima seduta SC PNIEC",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6549",
+   "pdf": [
+    {
+     "titolo": "Convocazione Odg Sc PNIEC n.88 Prot. 233336 del 12.11.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1452",
+     "sha256": "6b60ff824a35ae0a5fde6e80cbc4c56c1fe1f6c0f4116953fa14f9d665d5f4b9"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "10/11/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6550",
+   "pdf": [
+    {
+     "titolo": "Convoc Ass Plenaria n. 187 del 12.11.2026 prot. n.233387 del 10.11.2026",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1453",
+     "sha256": "e05e22f01abe07733eae12b3113ad9d018174fe5cd2de284dd5eb31fe7722d05"
     }
    ],
    "corrispondenze": []
