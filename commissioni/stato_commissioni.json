@@ -1,6 +1,32 @@
 {
- "ultimo_controllo": "2026-12-01",
+ "ultimo_controllo": "2026-12-02",
  "sedute": [
+  {
+   "data": "01/12/2026",
+   "titolo": "OdG prossima seduta SC PNIEC",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6610",
+   "pdf": [
+    {
+     "titolo": "Convocazione SC PNIEC n.90 Prot. 249546 del 3.12.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1468",
+     "sha256": "dad5c3c7074b2e4b8f581a3069013904ffc76e6050e9e5c4c1341c53dfe68967"
+    }
+   ],
+   "corrispondenze": []
+  },
+  {
+   "data": "01/12/2026",
+   "titolo": "Revisione OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6623",
+   "pdf": [
+    {
+     "titolo": "RETTIFICA Convocazione Odg Plenaria n.190 PROT. 250271 del 3.12.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1469",
+     "sha256": "525f6d41a7a2cca2141414065258498841dcef476643e3960d44658ed34e7200"
+    }
+   ],
+   "corrispondenze": []
+  },
   {
    "data": "04/11/2026",
    "titolo": "OdG prossima seduta VIA",
