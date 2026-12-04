@@ -1,6 +1,19 @@
 {
- "ultimo_controllo": "2026-12-02",
+ "ultimo_controllo": "2026-12-04",
  "sedute": [
+  {
+   "data": "03/12/2026",
+   "titolo": "OdG prossima seduta VIA",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6633",
+   "pdf": [
+    {
+     "titolo": "ODG SCVIA n. 75 del 07-12-2026-PROT",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1470",
+     "sha256": "d95cb9c5cf8cff55542e6dcdba4fe1448520ee7817ad6d1076134ae02bb106d6"
+    }
+   ],
+   "corrispondenze": []
+  },
   {
    "data": "01/12/2026",
    "titolo": "OdG prossima seduta SC PNIEC",
