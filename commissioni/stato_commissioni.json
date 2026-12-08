@@ -1,6 +1,19 @@
 {
- "ultimo_controllo": "2026-12-04",
+ "ultimo_controllo": "2026-12-08",
  "sedute": [
+  {
+   "data": "07/12/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6640",
+   "pdf": [
+    {
+     "titolo": "Convocazione Assemblea Plenaria n. 191 del 10.12.2026 Prot. n.254732 del 07.12.2026",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1471",
+     "sha256": "9905bd93df8683ad7a7f4b3ece0995873bacc17b9a37a5e5dcaf8877dec9b51c"
+    }
+   ],
+   "corrispondenze": []
+  },
   {
    "data": "03/12/2026",
    "titolo": "OdG prossima seduta VIA",
