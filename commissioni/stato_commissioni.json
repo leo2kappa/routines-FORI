@@ -1,5 +1,5 @@
 {
- "ultimo_controllo": "2026-12-10",
+ "ultimo_controllo": "2026-12-11",
  "sedute": [
   {
    "data": "09/12/2026",
@@ -20,9 +20,14 @@
    "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6649",
    "pdf": [
     {
-     "titolo": "ODG plenaria n.53 del 14-12-2026-prot",
-     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1473",
-     "sha256": "b553fecc5296951c21b6e0439d0c54efeca9605406d6c3e03ece43333070c2f3"
+     "titolo": "nuovo 1 ODG plenaria n.53 del 14-12-2026-prot",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1474",
+     "sha256": "c5d4b774dc7b1f6fe02f5ab320a85632401013163c6ddf60a4496bb6a9edd2cd"
+    },
+    {
+     "titolo": "ODG SCVIA n. 76 del 14-12-2026-prot",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1475",
+     "sha256": "cb91f5507980d64bd8633aee25c155c15d0544fa5610cbfed7c54cb2f2e217ef"
     }
    ],
    "corrispondenze": []
