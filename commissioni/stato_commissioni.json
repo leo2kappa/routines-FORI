@@ -1,6 +1,38 @@
 {
- "ultimo_controllo": "2026-12-11",
+ "ultimo_controllo": "2026-12-15",
  "sedute": [
+  {
+   "data": "14/12/2026",
+   "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6659",
+   "pdf": [
+    {
+     "titolo": "Convocazione Odg Plenaria n.192 Prot. 259131 del 17.12.26",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1476",
+     "sha256": "e140c19f8c97f15563d7f4eeb43154a6bc83fd326b2cc22a3b571420a5ea1fbb"
+    }
+   ],
+   "corrispondenze": [
+    {
+     "classificazione": "NEI NOSTRI COMUNI (non confermato: Energia Sorano)",
+     "pdf_pagina": "1",
+     "id": "9587",
+     "progetto": "Impianto eolico 5x6,6 MW (33 MW) con accumulo 18 MW, Montalto di Castro (VT)",
+     "proponente": "SKI 36 s.r.l.",
+     "comune": "Manciano (GR), solo opere di connessione",
+     "fase": "Istruttoria VIA"
+    },
+    {
+     "classificazione": "NEI NOSTRI COMUNI (non confermato: Energia Sorano)",
+     "pdf_pagina": "1-2",
+     "id": "10705",
+     "progetto": "AgriCastro, agrivoltaico 25,641 MWp con accumulo 20 MW",
+     "proponente": "ICA REN ACT s.r.l.",
+     "comune": "Ischia di Castro e Farnese (VT)",
+     "fase": "Parere tecnico"
+    }
+   ]
+  },
   {
    "data": "09/12/2026",
    "titolo": "OdG prossima seduta SC PNIEC",
