@@ -1,6 +1,29 @@
 {
- "ultimo_controllo": "2026-12-15",
+ "ultimo_controllo": "2026-12-16",
  "sedute": [
+  {
+   "data": "15/12/2026",
+   "titolo": "OdG prossima seduta SC PNIEC",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6660",
+   "pdf": [
+    {
+     "titolo": "Convocazione Assemblea SC PNIEC n. 92 del 17.12.2026",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1477",
+     "sha256": "b9700c78f838616a760f00c6eddeb095d27b44574223d0f012c692d45a39db22"
+    }
+   ],
+   "corrispondenze": [
+    {
+     "classificazione": "NEI NOSTRI COMUNI (non confermato: Energia Molise)",
+     "pdf_pagina": "2",
+     "id": "15298",
+     "progetto": "Musa, eolico onshore 34 WTG x 7,2 MW (244,8 MW)",
+     "proponente": "MUSA EOLICA S.r.l.",
+     "comune": "Bonefro, Casacalenda, Monacilioni, Ripabottoni, Sant'Elia a Pianisi (CB)",
+     "fase": "Verifica di ottemperanza"
+    }
+   ]
+  },
   {
    "data": "14/12/2026",
    "titolo": "OdG prossima seduta Plenaria PNIEC-PNRR",
