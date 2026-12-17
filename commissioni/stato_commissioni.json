@@ -1,6 +1,19 @@
 {
- "ultimo_controllo": "2026-12-16",
+ "ultimo_controllo": "2026-12-17",
  "sedute": [
+  {
+   "data": "16/12/2026",
+   "titolo": "OdG prossima seduta VIA",
+   "indirizzo": "https://va.mite.gov.it/it-IT/Comunicazione/DettaglioCommissioniTecniche/6668",
+   "pdf": [
+    {
+     "titolo": "ODG SCVIA n. 77 del 21-12-2026",
+     "indirizzo": "https://va.mite.gov.it/File/DocumentoPortale/1478",
+     "sha256": "a8ee0b8dca6c0edeec67185517961c2a2032971448263c0fee0e934cca4c190b"
+    }
+   ],
+   "corrispondenze": []
+  },
   {
    "data": "15/12/2026",
    "titolo": "OdG prossima seduta SC PNIEC",
