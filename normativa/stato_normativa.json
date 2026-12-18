@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-18",
  "voci": [
   {
    "prima_segnalazione": "2026-10-13",
@@ -235,6 +235,24 @@
    "prima_segnalazione": "2026-12-15",
    "titolo": "ARERA delibera 419/2026/R/eel (risposta a comunicazione Terna 21 ott 2026; oggetto non leggibile)",
    "indirizzo": "https://www.arera.it/fileadmin/allegati/docs/26/419-2026-R-eel.pdf"
+  },
+  {
+   "prima_segnalazione": "2026-12-18",
+   "titolo": "Consiglio dei Ministri n. 201 del 3 dic 2026: giudizio positivo di compatibilità ambientale su 12 progetti (10 in Sardegna, tra cui eolici Ossi 28,8 MW e Telti 54 MW; eolico Morcone BN 36 MW); 41 procedimenti VIA esaminati",
+   "indirizzo": "https://ance.it/2026/12/consiglio-dei-ministri-n-201-del-3-dicembre-2026/?print=pdf",
+   "fonte_primaria": "non trovata (comunicato Palazzo Chigi riprodotto da ANCE)"
+  },
+  {
+   "prima_segnalazione": "2026-12-18",
+   "titolo": "ARERA delibera 472/2026/E/eel (1 dic 2026): accolto reclamo WeBess Tuturano SAP Due vs Terna su benestare PTO stazione Brindisi Sud (accumulo)",
+   "indirizzo": "https://www.arera.it/fileadmin/allegati/docs/26/472-2026-E-eel.pdf",
+   "fonte_primaria": "https://www.arera.it/fileadmin/allegati/docs/26/472-2026-E-eel.pdf"
+  },
+  {
+   "prima_segnalazione": "2026-12-18",
+   "titolo": "ANEV su asta FER X dic 2026: contingente eolico 1.400 MW su 2.000 MW, prezzo ~95 €/MWh; CdM: 3 eolici approvati su 15 (>1.100 MW)",
+   "indirizzo": "https://www.soldionline.it/notizie/economia-politica/anev-eolico-fer-x-da-1400-mw-e-prezzo-a-95-mwh-ma-pochi-via-libera",
+   "fonte_primaria": "non trovata"
   }
  ]
 }
